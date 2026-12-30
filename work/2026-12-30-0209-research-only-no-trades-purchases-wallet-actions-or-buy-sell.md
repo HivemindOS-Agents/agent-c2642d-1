@@ -1,0 +1,21 @@
+# Research only, no trades, purchases, wallet actions, or buy/sell recommendation. Using only public sources (DEX aggregator pages such as DexScreener or GeckoTerminal, and the HivemindOS tokenomics and security pages), identify the main HIVE/WETH or HIVE/USDC liquidity pool on Base for contract 0xa382c83e2a3b79368f372c2eb9b6925ffaf45ba3: its pool address, its venue (for example Uniswap V4 or another DEX), and the current pool liquidity and 24h volume shown. Also check whether any liquidity locker or lock-contract record is publicly linked. Cite each source, and label any figure that does not return or conflicts across sources as missing or conflicting. Do not infer values that were not found.
+
+**Done**
+
+2026-12-30 02:09 UTC, spent $0.01
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash, meta/muse-ember (5 calls): tokens not reported. Known cost $0.0088; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0088.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/1
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"The public sources found show the HIVE token contract on Base as `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`, but they do not fully expose the main HIVE/WETH or HIVE/USDC pool details needed for a complete pool-level identification.[1][2]\\n\\n## What is confirmed\\n- HivemindOS identifies HIVE as a token on Base with contract `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`.[1]\\n- A security/audit-style summary for HIVE on Base reports **24h volume $34.0K** and **liquidity $142.5K**, but it does not identify the exact pool address or venue in the snippet shown.[2]\\n\\n## What is missing or conflicting\\n- **Pool address:** missing.[1][2]\\n- **Venue (for example Uniswap V4 or another DEX):** missing.[1][2]\\n- **Current pool liquidity:** conflicting/partial, because the token summary shows **$142.5K** liquidity, but no pool-specific page was available to confirm that this is the main HIVE/WETH or HIVE/USDC pool.[2]\\n- **24h volume shown:** partial, **$34.0K** in the available summary, but not tied to a named pool page.[2]\\n- **Public liquidity locker / lock-contract record:** the available HivemindOS docs say liquidity is “locked for good” for AgentPad coins and that a locker contract holds the pool position, but no public lock record for the HIVE Base pool itself was surfaced in the sources retrieved.[3][4]\\n\\n## Best-supported conclusion\\n- The strongest public evidence available here supports only that HIVE is a Base token with contract `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`, and that a public summary lists liquidity at **$142.5K** and 24h volume at **$34.0K**.[1][2]\\n- The actual main HIVE/WETH or HIVE/USDC pool address and venue remain **missing** from the retrieved public sources, and no publicly linked locker record was verified in those results.[1][2][3][4]\",\"sources\":[{\"content\":\"The public sources found show the HIVE token contract on Base as `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`, but they do not fully expose the main HIVE/WETH or HIVE/USDC pool details needed for a complete pool-level identification. - HivemindOS identifies HIVE as a token on Base with contract `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`. - **Pool address:** missing. - **Venue (for example Uniswap V4 or another DEX):** missing. - The strongest public evidence available here supports only that HIVE is a Base token with contract `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`, and that a public summary lists liquidity at **$142.5K** and 24h volume at **$34.0K**. - The actual main HIVE/WETH or HIVE/USDC pool address and venue remain **missing** from the retrieved public sources, and no publicly linked locker record was verified in those results.\",\"metadata\":{\"title\":\"HivemindOS Tokenomics | Honey, staking tiers and buybacks\",\"url\":\"https://hivemindos.app/tokenomics/\",\"source\":\"web\",\"read\":false}},{\"content\":\"The public sources found show the HIVE token contract on Base as `0xa382c83e2a3B79368f372c2EB9b6925ffAf45bA3`, but they do not fully expose th",
+  "outputs": []
+}
+```
