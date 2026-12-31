@@ -1,0 +1,21 @@
+# Use Answer Engine to research only, no trades, purchases, wallet actions, or buy/sell recommendation. Using only public sources, check whether the HIVE token on Base (contract 0xa382c83e2a3b79368f372c2eb9b6925ffaf45ba3) has a publicly indexed holder distribution: the top holders' share of supply, as shown on BaseScan's holders tab or a block-explorer/Blockscout holder list. Report the page URL, the holder count and the top-1, top-10 and top-100 percentages only if they are returned, cite sources, label anything not found as missing, and do not infer distribution from holder-count growth.
+
+**Done**
+
+2026-12-31 02:08 UTC, spent $0.01
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash, meta/muse-ember (5 calls): tokens not reported. Known cost $0.0057; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0057.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/1
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"The BaseScan token page for HIVE is publicly indexed and shows **582 holders** for contract `0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3`.[1] The page URL is `https://basescan.org/token/0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3`.[1]\\n\\n## Holder distribution\\n- **Top-1 share:** missing from the indexed snippet.[1]\\n- **Top-10 share:** missing from the indexed snippet.[1]\\n- **Top-100 share:** missing from the indexed snippet.[1]\\n\\n## What is available\\n- **Holder count:** 582.[1]\\n- **Public holder-distribution page:** yes, the BaseScan token page is indexed.[1]\\n\\n## What is not available in the returned source\\n- The search result snippet does **not** expose the holders-tab breakdown for top-1, top-10, or top-100 supply shares.[1]\\n- No Blockscout holder-list result for this specific contract was returned, so those percentages cannot be confirmed from the gathered sources without inferring from holder-count growth, which is not allowed here.[1]\",\"sources\":[{\"content\":\"The BaseScan token page for HIVE is publicly indexed and shows **582 holders** for contract `0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3`. The page URL is `https://basescan.org/token/0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3`. - **Top-1 share:** missing from the indexed snippet. - **Top-10 share:** missing from the indexed snippet. - **Top-100 share:** missing from the indexed snippet. - **Holder count:** 582. - **Public holder-distribution page:** yes, the BaseScan token page is indexed. - The search result snippet does **not** expose the holders-tab breakdown for top-1, top-10, or top-100 supply shares. - No Blockscout holder-list result for this specific contract was returned, so those percentages cannot be confirmed from the gathered sources without inferring from holder-count growth, which is not allowed here.\",\"metadata\":{\"title\":\"HIVE (hive) | ERC-20 | Address: 0xA382c83e...ffAf45bA3 | BaseScan\",\"url\":\"https://basescan.org/token/0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3\",\"source\":\"web\",\"read\":false}},{\"content\":\"HIVE Token Receipts | HivemindOS Docs\",\"metadata\":{\"title\":\"HIVE Token Receipts | HivemindOS Docs\",\"url\":\"https://liamvisionary.github.io/hivemindos/for-investors/hive-token-receipts.html\",\"source\":\"web\",\"read\":false}},{\"content\":\"AI infra on Base: the ecosystem on Blocktronics\",\"metadata\":{\"title\":\"AI infra on Base: the ecosystem on Blocktronics\",\"url\":\"https://blocktronics.xyz/ecosystems/ai-agents-base?all=1\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hive Block Explorer — accounts, blocks, witnesses & analytics\",\"metadata\":{\"title\":\"Hive Block Explorer — accounts, blocks, witnesses & analytics\",\"url\":\"https://hivescan.info/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Ethereum Hive Token Holders\",\"metadata\":{\"title\":\"Ethereum Hive Token Holders\",\"url\":\"https://etherscan.io/token/tokenholderchart/0x10b506ae42b5466d548edc4c02a4ce9828386c75\",\"source\":\"web\",\"read\":false}},{\"content\":\"Hive Token Price: HIVE/USD Live Price Chart, Market Cap & News ",
+  "outputs": []
+}
+```
